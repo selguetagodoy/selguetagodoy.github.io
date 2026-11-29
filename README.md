@@ -43,7 +43,9 @@ Versión internacional aceptada: **Sebastian Elgueta Godoy**
 
 ## Laboratorio y buscador
 
-- [Laboratorio Digital](https://selguetagodoy.github.io/laboratorio.html): Atlas, RINDELAB y dashboard de data centers.
+- [Laboratorio Digital](https://selguetagodoy.github.io/laboratorio.html): Atlas, RINDELAB, dashboard de data centers, HealthScope y TechScope.
+- [HealthScope Chile](https://selguetagodoy.github.io/healthscope/): inteligencia sanitaria y farmacéutica. [Repositorio](https://github.com/selguetagodoy/healthscope).
+- [TechScope Chile](https://selguetagodoy.github.io/techscope-chile/): tecnología, regulación y economía digital. [Repositorio](https://github.com/selguetagodoy/techscope-chile).
 - [Buscar investigaciones](https://selguetagodoy.github.io/investigacion.html#buscador): índice estático generado con node scripts/build-search-index.mjs.
 
 ## Actualización automática del buscador
