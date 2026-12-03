@@ -1,0 +1,132 @@
+{
+  "@context": "https://schema.org",
+  "@type": "DataCatalog",
+  "@id": "https://selguetagodoy.github.io/observatorios-datos.html#catalog",
+  "url": "https://selguetagodoy.github.io/observatorios-datos.html",
+  "name": "Catálogo de datos de TechScope y HealthScope Chile",
+  "description": "Catálogo de conjuntos de datos dinámicos de los observatorios independientes de inteligencia regulatoria en Chile.",
+  "inLanguage": "es-CL",
+  "creator": {
+    "@type": "Person",
+    "@id": "https://selguetagodoy.github.io/#person",
+    "name": "Sebastián Elgueta Godoy",
+    "url": "https://selguetagodoy.github.io/"
+  },
+  "dataset": [
+    {
+      "@type": "Dataset",
+      "@id": "https://selguetagodoy.github.io/observatorios-datos.html#dataset-1",
+      "name": "Registro documental de regulación tecnológica de Chile",
+      "description": "Selección dinámica de registros documentales de regulación tecnológica, con identificador, título, organismo, fechas, estado editorial y enlace de origen. La cobertura y el estado de las fuentes varían.",
+      "url": "https://selguetagodoy.github.io/techscope-chile/radar/",
+      "inLanguage": "es-CL",
+      "spatialCoverage": {
+        "@type": "Place",
+        "name": "Chile"
+      },
+      "creator": {
+        "@id": "https://selguetagodoy.github.io/#person"
+      },
+      "includedInDataCatalog": {
+        "@id": "https://selguetagodoy.github.io/observatorios-datos.html#catalog"
+      },
+      "distribution": {
+        "@type": "DataDownload",
+        "encodingFormat": "application/json",
+        "contentUrl": "https://selguetagodoy.github.io/techscope-chile/data/records.json"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://selguetagodoy.github.io/observatorios-datos.html#dataset-2",
+      "name": "Registro editorial de decisiones sanitarias de Chile",
+      "description": "Registros editoriales con identificador, autoridad, materia, fecha del hecho, fecha de publicación, estado y enlace de origen. No representa la totalidad de decisiones sanitarias.",
+      "url": "https://selguetagodoy.github.io/healthscope/radar/",
+      "inLanguage": "es-CL",
+      "spatialCoverage": {
+        "@type": "Place",
+        "name": "Chile"
+      },
+      "creator": {
+        "@id": "https://selguetagodoy.github.io/#person"
+      },
+      "includedInDataCatalog": {
+        "@id": "https://selguetagodoy.github.io/observatorios-datos.html#catalog"
+      },
+      "distribution": {
+        "@type": "DataDownload",
+        "encodingFormat": "application/json",
+        "contentUrl": "https://selguetagodoy.github.io/healthscope/events.json"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://selguetagodoy.github.io/observatorios-datos.html#dataset-3",
+      "name": "Selección de registros sanitarios de medicamentos",
+      "description": "Selección de registros sanitarios consultados al ISP. No constituye el registro sanitario completo ni acredita cobertura o disponibilidad comercial.",
+      "url": "https://selguetagodoy.github.io/healthscope/medicamentos/",
+      "inLanguage": "es-CL",
+      "spatialCoverage": {
+        "@type": "Place",
+        "name": "Chile"
+      },
+      "creator": {
+        "@id": "https://selguetagodoy.github.io/#person"
+      },
+      "includedInDataCatalog": {
+        "@id": "https://selguetagodoy.github.io/observatorios-datos.html#catalog"
+      },
+      "distribution": {
+        "@type": "DataDownload",
+        "encodingFormat": "application/json",
+        "contentUrl": "https://selguetagodoy.github.io/healthscope/data/isp-registry.json"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://selguetagodoy.github.io/observatorios-datos.html#dataset-4",
+      "name": "Líneas de órdenes de compra de medicamentos",
+      "description": "Datos públicos de compras farmacéuticas organizados por línea de orden. Verificar período, unidad, estado, moneda y fuente antes de comparar valores.",
+      "url": "https://selguetagodoy.github.io/healthscope/compras-farmaceuticas/",
+      "inLanguage": "es-CL",
+      "spatialCoverage": {
+        "@type": "Place",
+        "name": "Chile"
+      },
+      "creator": {
+        "@id": "https://selguetagodoy.github.io/#person"
+      },
+      "includedInDataCatalog": {
+        "@id": "https://selguetagodoy.github.io/observatorios-datos.html#catalog"
+      },
+      "distribution": {
+        "@type": "DataDownload",
+        "encodingFormat": "text/csv",
+        "contentUrl": "https://selguetagodoy.github.io/healthscope/data/procurement-lines.csv"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://selguetagodoy.github.io/observatorios-datos.html#dataset-5",
+      "name": "Registros de estudios clínicos en Chile",
+      "description": "Registros públicos de estudios clínicos seleccionados por el observatorio. El estado reportado no acredita eficacia, autorización comercial ni disponibilidad del tratamiento.",
+      "url": "https://selguetagodoy.github.io/healthscope/ensayos-clinicos/",
+      "inLanguage": "es-CL",
+      "spatialCoverage": {
+        "@type": "Place",
+        "name": "Chile"
+      },
+      "creator": {
+        "@id": "https://selguetagodoy.github.io/#person"
+      },
+      "includedInDataCatalog": {
+        "@id": "https://selguetagodoy.github.io/observatorios-datos.html#catalog"
+      },
+      "distribution": {
+        "@type": "DataDownload",
+        "encodingFormat": "application/json",
+        "contentUrl": "https://selguetagodoy.github.io/healthscope/data/clinical-trials.json"
+      }
+    }
+  ]
+}
