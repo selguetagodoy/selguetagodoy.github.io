@@ -1,0 +1,36 @@
+name: Observatory public SEO and mobile audit
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 11 * * *'
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/observatory_public_audit.py'
+      - '.github/workflows/observatory-audit.yml'
+permissions:
+  contents: read
+concurrency:
+  group: observatory-public-audit
+  cancel-in-progress: false
+jobs:
+  public-audit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install playwright==1.51.0
+      - run: google-chrome --version
+      - name: Test production URLs and mobile lab metrics
+        run: python scripts/observatory_public_audit.py
+      - name: Retain measured evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: observatory-audit
+          path: seo-audit.json
+          if-no-files-found: warn
+          retention-days: 30
