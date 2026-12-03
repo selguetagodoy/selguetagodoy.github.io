@@ -119,3 +119,10 @@ Use **Sebastián Elgueta Godoy** as the canonical name. The unaccented form **Se
 ## Public regulatory data catalogs
 - [TechScope Chile datasets](https://selguetagodoy.github.io/techscope-chile/datasets/)
 - [HealthScope Chile datasets](https://selguetagodoy.github.io/healthscope/datasets/)
+
+## Versioned public APIs
+- [TechScope API manifest](https://selguetagodoy.github.io/techscope-chile/api/v1/manifest.json): real public-source collections, dates, scope and access paths.
+- [TechScope developer guide and OpenAPI](https://selguetagodoy.github.io/techscope-chile/developers/)
+- [HealthScope API manifest](https://selguetagodoy.github.io/healthscope/api/v1/manifest.json): public health and pharmaceutical data snapshots, with source references and coverage limits.
+- [HealthScope developer guide and OpenAPI](https://selguetagodoy.github.io/healthscope/developers/)
+- [Read-only MCP server source](https://github.com/selguetagodoy/techscope-chile/tree/main/regulatory_mcp): local tool for documentary retrieval; no public endpoint or automatic assistant connection.
