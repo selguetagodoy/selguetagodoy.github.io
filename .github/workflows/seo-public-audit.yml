@@ -1,0 +1,42 @@
+name: Public SEO audit
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 11 * * 1'
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/seo_public_audit.py'
+      - '.github/workflows/seo-public-audit.yml'
+permissions:
+  contents: read
+concurrency:
+  group: public-seo-audit
+  cancel-in-progress: true
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify public sitemaps and sampled HTML
+        shell: bash
+        run: |
+          set -o pipefail
+          python scripts/seo_public_audit.py | tee seo-public-audit.md
+      - name: Publish audit summary
+        if: always()
+        run: |
+          if [ -f seo-public-audit.md ]; then cat seo-public-audit.md >> "$GITHUB_STEP_SUMMARY"; fi
+      - name: Save reproducible evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: seo-public-audit
+          path: |
+            seo-public-audit.json
+            seo-public-audit.md
+          retention-days: 90
