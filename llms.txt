@@ -115,3 +115,7 @@ Use **Sebastián Elgueta Godoy** as the canonical name. The unaccented form **Se
 
 - [Catálogo de datos de TechScope y HealthScope Chile](https://selguetagodoy.github.io/observatorios-datos.html): downloadable dynamic datasets and citation guidance.
 - [Schema.org DataCatalog JSON-LD](https://selguetagodoy.github.io/observatorios-datos.jsonld): structured metadata for the public datasets.
+
+## Public regulatory data catalogs
+- [TechScope Chile datasets](https://selguetagodoy.github.io/techscope-chile/datasets/)
+- [HealthScope Chile datasets](https://selguetagodoy.github.io/healthscope/datasets/)
