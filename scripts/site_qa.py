@@ -637,10 +637,12 @@ def main() -> int:
 
         if not parser.has_canonical:
             warnings.append(f"{page.name}: sin canonical")
-        elif parser.canonical_url and parser.canonical_url not in sitemap_locs:
-            failures.append(
-                f"{page.name}: canonical no está en sitemap — {parser.canonical_url}"
-            )
+        elif parser.canonical_url:
+            directives = {part.strip().lower() for part in parser.meta_names.get("robots", "").split(",")}
+            if "noindex" in directives and parser.canonical_url in sitemap_locs:
+                failures.append(f"{page.name}: página noindex incluida en sitemap — {parser.canonical_url}")
+            elif "noindex" not in directives and parser.canonical_url not in sitemap_locs:
+                failures.append(f"{page.name}: canonical no está en sitemap — {parser.canonical_url}")
         if not parser.has_description:
             warnings.append(f"{page.name}: sin meta description")
 
