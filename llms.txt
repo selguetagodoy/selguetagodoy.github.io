@@ -94,3 +94,12 @@ Use **Sebastián Elgueta Godoy** as the canonical name. The unaccented form **Se
 - [Regulatory radar](https://selguetagodoy.github.io/techscope-chile/radar/): Documentary register with permanent records and original source links.
 - [Sources and coverage](https://selguetagodoy.github.io/techscope-chile/fuentes/): Coverage and provenance.
 - [TechScope sitemap](https://selguetagodoy.github.io/techscope-chile/sitemap.xml): Public canonical URLs.
+
+## HealthScope Chile — healthcare regulatory intelligence observatory
+
+- [HealthScope Chile](https://selguetagodoy.github.io/healthscope/): Independent observatory created by Sebastián Elgueta Godoy, covering healthcare regulation, pharmaceutical policy, public procurement, GES and Ley Ricarte Soto, rare diseases and health financing in Chile.
+- [Source guide](https://selguetagodoy.github.io/healthscope/llms.txt): Public coverage, methodology, citation and limitations.
+- [Regulatory radar](https://selguetagodoy.github.io/healthscope/radar/): Public-source monitoring and permanent event records.
+- [Methodology](https://selguetagodoy.github.io/healthscope/METHODOLOGY.md): Editorial verification and evidence rules.
+- [HealthScope sitemap](https://selguetagodoy.github.io/healthscope/sitemap.xml): Canonical public pages.
+- [Repository](https://github.com/selguetagodoy/healthscope): Source code and documentation.
