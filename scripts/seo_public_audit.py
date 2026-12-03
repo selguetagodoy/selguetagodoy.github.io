@@ -68,6 +68,61 @@ def page_check(url):
         if not p.blocks:row["warnings"].append("No JSON-LD detected")
     except Exception as exc:row["errors"].append(str(exc))
     return row
+def identity_check():
+    """Verify canonical author references without assuming search indexation."""
+    person_id=HOST+"#person"
+    youtube="https://www.youtube.com/channel/UC_zt-e3TtB4iq30qHyADD9w"
+    google_sites="https://sites.google.com/view/sebastianelguetagodoy"
+    result=[]
+    def nodes(value):
+        if isinstance(value,dict):
+            yield value
+            for v in value.values():yield from nodes(v)
+        elif isinstance(value,list):
+            for v in value:yield from nodes(v)
+    for path in ("","bio.html","bio-en.html","en-la-web.html","research.jsonld","profile.md","llms.txt"):
+        row={"url":HOST+path,"warnings":[]}
+        try:
+            body,status,*_=fetch(HOST+path);raw=body.decode("utf-8",errors="replace")
+            row["status"]=status
+            row["youtube_present"]=youtube in raw
+            row["google_sites_present"]=google_sites in raw
+            if path.endswith(".jsonld") or path.endswith(".html") or not path:
+                if path.endswith(".jsonld"):graphs=[json.loads(raw)]
+                else:
+                    page=Page();page.feed(raw);graphs=[json.loads(b) for b in page.blocks]
+                people=[n for g in graphs for n in nodes(g) if n.get("@type")=="Person" and n.get("@id")==person_id]
+                row["canonical_person"]=bool(people)
+                if not people:row["warnings"].append("Canonical Person not found")
+            for key in ("youtube_present","google_sites_present"):
+                if not row[key]:row["warnings"].append("Missing "+key.replace("_present","").replace("_"," ")+" reference")
+        except Exception as exc:row["warnings"].append(str(exc))
+        result.append(row)
+    return result
+def doi_check():
+    """Check the metadata and license of version-specific records, not raw archives."""
+    rows=[]
+    try:
+        raw,*_=fetch(HOST+"research-portfolio.json")
+        projects=json.loads(raw)["projects"]
+    except Exception as exc:return [{"warnings":["Portfolio unavailable: "+str(exc)]}]
+    for project in projects:
+        doi=project.get("version_doi","")
+        row={"project":project.get("id"),"doi":doi,"warnings":[]}
+        try:
+            prefix="https://doi.org/10.5281/zenodo."
+            if not doi.startswith(prefix) or not doi[len(prefix):].isdigit():raise ValueError("Unexpected DOI format")
+            data,*_=fetch("https://zenodo.org/api/records/"+doi[len(prefix):])
+            record=json.loads(data);meta=record["metadata"]
+            row["version"]=meta.get("version")
+            row["license"]=meta.get("license",{}).get("id")
+            row["files"]=len(record.get("files",[]))
+            if row["version"]!=project.get("latest_citable_version"):row["warnings"].append("Version mismatch")
+            if not row["license"]:row["warnings"].append("License not declared")
+            if not row["files"]:row["warnings"].append("No archived files")
+        except Exception as exc:row["warnings"].append(str(exc))
+        rows.append(row)
+    return rows
 def main():
     report={"checked_at_utc":datetime.datetime.now(datetime.timezone.utc).isoformat(),"method":"Full sitemap XML/URL structure; bounded public HTML sample; not search-engine indexation or Core Web Vitals","sitemaps":[],"pages":[],"errors":[],"warnings":[]}
     candidates=[]
@@ -109,6 +164,10 @@ def main():
         if p.get("title"):titles[p["title"]].append(p["url"])
     report["duplicate_titles_sample"]={t:u for t,u in titles.items() if len(u)>1}
     report["summary"]={"sitemaps":len(report["sitemaps"]),"declared":sum(x["declared"] for x in report["sitemaps"]),"unique_across_sitemaps":len(seen) if "seen" in locals() else 0,"tested":len(report["pages"]),"pages_with_errors":sum(bool(p["errors"]) for p in report["pages"]),"pages_with_warnings":sum(bool(p["warnings"]) for p in report["pages"]),"structural_errors":len(report["errors"])}
+    report["identity_checks"]=identity_check()
+    report["doi_checks"]=doi_check()
+    report["summary"]["identity_warnings"]=sum(len(r["warnings"]) for r in report["identity_checks"])
+    report["summary"]["doi_warnings"]=sum(len(r["warnings"]) for r in report["doi_checks"])
     Path("seo-public-audit.json").write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding="utf-8")
     print("# Public SEO audit\n")
     for k,v in report["summary"].items():print(f"- {k}: {v}")
@@ -116,5 +175,8 @@ def main():
     for p in report["pages"]:
         for e in p["errors"]:print("- ERROR "+p["url"]+": "+e)
         for w in p["warnings"]:print("- WARN "+p["url"]+": "+w)
+    for check in ("identity_checks","doi_checks"):
+        for row in report[check]:
+            for warning in row["warnings"]:print("- WARN "+str(row.get("url",row.get("doi","portfolio")))+": "+warning)
     if report["errors"] or report["summary"]["pages_with_errors"]:raise SystemExit(1)
 if __name__=="__main__":main()
