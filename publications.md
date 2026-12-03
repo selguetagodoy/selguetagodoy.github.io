@@ -168,3 +168,33 @@ https://www.ciperchile.cl/2026/01/09/casen-2024-y-el-bano-de-realidad-necesario/
 Published 22 May 2024 under the historical byline **Sebastián Godoy Elgueta**. The article discusses high-speed connectivity, urban development and the digital economy in Valparaíso.
 
 https://www.ciperchile.cl/2024/05/22/cartas-valparaiso-e-internet/
+
+## Independent editorial archive — WordPress
+
+Original public analyses; these are opinion and methodological articles, not peer-reviewed papers.
+
+### Inteligencia regulatoria en Chile: cómo pasar de la noticia al dato verificable
+
+Published 2026-12-03. Metodología para distinguir decisiones, propuestas, competencias y evidencia verificable en el seguimiento regulatorio.
+
+https://sebastianelguetagodoy.wordpress.com/2026/12/03/inteligencia-regulatoria-chile-datos-verificables/
+
+### Data centers, energía y territorio: preguntas para una agenda pública
+
+Published 2026-09-17. Infraestructura digital, energía, política industrial y condiciones territoriales.
+
+https://sebastianelguetagodoy.wordpress.com/2026/09/17/data-centers-energia-y-territorio-preguntas-para-una-agenda-publica/
+
+### Telecomunicaciones e inclusión digital: medir más allá de la velocidad
+
+Published 2026-09-17. Medición de acceso, calidad, capacidades y asequibilidad de la conectividad.
+
+https://sebastianelguetagodoy.wordpress.com/2026/09/17/telecomunicaciones-e-inclusion-digital-medir-mas-alla-de-la-velocidad/
+
+### Infraestructura digital y territorio: por qué la conectividad se decide localmente
+
+Published 2026-09-17. Análisis territorial de la infraestructura, instituciones y experiencia de acceso.
+
+https://sebastianelguetagodoy.wordpress.com/2026/09/17/infraestructura-digital-y-territorio-por-que-la-conectividad-se-decide-localmente/
+
+Author's editorial site: https://sebastianelguetagodoy.wordpress.com/
