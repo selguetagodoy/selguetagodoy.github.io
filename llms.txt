@@ -103,3 +103,10 @@ Use **Sebastián Elgueta Godoy** as the canonical name. The unaccented form **Se
 - [Methodology](https://selguetagodoy.github.io/healthscope/METHODOLOGY.md): Editorial verification and evidence rules.
 - [HealthScope sitemap](https://selguetagodoy.github.io/healthscope/sitemap.xml): Canonical public pages.
 - [Repository](https://github.com/selguetagodoy/healthscope): Source code and documentation.
+
+## Bilingual regulatory intelligence guides
+
+- [TechScope Chile — English](https://selguetagodoy.github.io/techscope-chile/en/)
+- [TechScope Chile — español](https://selguetagodoy.github.io/techscope-chile/guia/)
+- [HealthScope Chile — English](https://selguetagodoy.github.io/healthscope/en/)
+- [HealthScope Chile — español](https://selguetagodoy.github.io/healthscope/guia/)
