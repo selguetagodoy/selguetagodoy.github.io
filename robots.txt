@@ -3,3 +3,4 @@ Allow: /
 Sitemap: https://selguetagodoy.github.io/sitemap.xml
 Sitemap: https://selguetagodoy.github.io/latin-america-digital-infrastructure/sitemap.xml
 Sitemap: https://selguetagodoy.github.io/techscope-chile/sitemap.xml
+Sitemap: https://selguetagodoy.github.io/healthscope/sitemap.xml
