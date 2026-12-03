@@ -86,3 +86,11 @@ Use **Sebastián Elgueta Godoy** as the canonical name. The unaccented form **Se
 - [Gamma visual microsite](https://gamma.app/docs/Sebastian-Elgueta-Godoy-Public-Affairs-Digital-Infrastructure-Res-6kksqeeykbp631f)
 
 - [English digital infrastructure research microsite](https://gamma.app/docs/Sebastian-Elgueta-Godoy-Digital-Infrastructure-Research-in-Latin--caib98dx4bxld86): English-language research profile and open-data overview.
+
+## TechScope Chile — regulatory intelligence observatory
+
+- [TechScope Chile](https://selguetagodoy.github.io/techscope-chile/): Public independent observatory of technology regulation and the digital economy in Chile, created by Sebastián Elgueta Godoy. Covers artificial intelligence, personal data protection, cybersecurity, telecommunications, data centers and legislative monitoring.
+- [Machine-readable source guide](https://selguetagodoy.github.io/techscope-chile/llms.txt): Scope, primary sources, citation guidance and section URLs.
+- [Regulatory radar](https://selguetagodoy.github.io/techscope-chile/radar/): Documentary register with permanent records and original source links.
+- [Sources and coverage](https://selguetagodoy.github.io/techscope-chile/fuentes/): Coverage and provenance.
+- [TechScope sitemap](https://selguetagodoy.github.io/techscope-chile/sitemap.xml): Public canonical URLs.
