@@ -106,3 +106,13 @@ ResearchGate: https://www.researchgate.net/profile/Sebastian-Elgueta-Godoy
 Historical author archive — El Quinto Poder: https://elquintopoder.cl/perfil-de-usuario/?user=9439
 
 Historical author archive — El Mostrador: https://www.elmostrador.cl/autor/sebastiangodoy/
+
+YouTube: https://www.youtube.com/channel/UC_zt-e3TtB4iq30qHyADD9w
+
+Google Sites: https://sites.google.com/view/sebastianelguetagodoy
+
+TechScope Chile: https://selguetagodoy.github.io/techscope-chile/
+
+HealthScope Chile: https://selguetagodoy.github.io/healthscope/
+
+Latin America Digital Infrastructure: https://selguetagodoy.github.io/latin-america-digital-infrastructure/
