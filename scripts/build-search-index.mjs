@@ -30,7 +30,7 @@ const curated=[
 ["movilidad-urbana-geografia-oportunidades-forestal.html","investigacion","movilidad urbana geografía forestal viña del mar"],
 ["territorio.html","investigacion","territorio politicas publicas desarrollo"],
 ["metodologia-reproducibilidad.html","datos","metodologia reproducibilidad fuentes"],
-["publicaciones.html","publicaciones","publicaciones articulos academia"],
+["publicaciones.html","publicaciones","publicaciones articulos academia Los Bronces valor compartido legitimidad social minería asuntos públicos La Tercera Chócale Andes Online"],
 ["linkedin-publicaciones.html","publicaciones","articulos linkedin reflexiones"],
 ["laboratorio.html","herramientas","laboratorio aplicaciones atlas rindelab data centers"],
 ["proyectos.html","herramientas","proyectos repositorios aplicaciones herramientas"]
