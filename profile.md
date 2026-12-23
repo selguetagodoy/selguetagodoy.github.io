@@ -60,7 +60,7 @@ Sebastián develops source-backed research using public data, longitudinal indic
 
 ## Selected opinion publication — Los Bronces
 
-[Los Bronces: cuando el valor compartido no es tan compartido](https://selguetagodoy.github.io/publicaciones.html#los-bronces) — Sebastián Elgueta Godoy, December 2026. Verified editorial editions: [La Tercera](https://www.latercera.com/cartas-al-director/noticia/cuando-el-valor-compartido-no-es-compartido/) (2026-12-22); [Chócale](https://chocale.cl/opinion/cartas-al-director/los-bronces-cuando-el-valor-compartido-no-es-tan-compartido) (2026-12-21); [Andes Online](https://www.losandesonline.cl/noticias/64212/los-bronces-cuando-el-valor-compartido-no-es-tan-compartido.html) (2026-12-22).
+[Los Bronces: cuando el valor compartido no es tan compartido](https://selguetagodoy.github.io/publicaciones.html#los-bronces) — Sebastián Elgueta Godoy, December 2026. Verified editorial editions: [La Tercera](https://www.latercera.com/cartas-al-director/noticia/cuando-el-valor-compartido-no-es-compartido/) (2026-12-22); [Chócale](https://chocale.cl/opinion/cartas-al-director/los-bronces-cuando-el-valor-compartido-no-es-tan-compartido/) (2026-12-21); [Andes Online](https://www.losandesonline.cl/noticias/64212/los-bronces-cuando-el-valor-compartido-no-es-tan-compartido.html) (2026-12-22).
 
 ## Research principles
 

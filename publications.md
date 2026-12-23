@@ -54,7 +54,7 @@ Selected indexed posts include Ookla Chile Q2 2026, Informe del sector Teleco 20
 Opinion column by Sebastián Elgueta Godoy on the Los Bronces environmental crisis, corporate reputation, social legitimacy, citizen participation and transparency in Chilean mining. A single contribution, published in three verified editorial editions:
 
 - **La Tercera** (2026-12-22) — [Cuando el valor compartido no es compartido](https://www.latercera.com/cartas-al-director/noticia/cuando-el-valor-compartido-no-es-compartido/).
-- **Chócale** (2026-12-21) — [Los Bronces: Cuando el valor compartido no es tan compartido](https://chocale.cl/opinion/cartas-al-director/los-bronces-cuando-el-valor-compartido-no-es-tan-compartido).
+- **Chócale** (2026-12-21) — [Los Bronces: Cuando el valor compartido no es tan compartido](https://chocale.cl/opinion/cartas-al-director/los-bronces-cuando-el-valor-compartido-no-es-tan-compartido/).
 - **Andes Online** (2026-12-22) — [Los Bronces: cuando el valor compartido no es tan compartido](https://www.losandesonline.cl/noticias/64212/los-bronces-cuando-el-valor-compartido-no-es-tan-compartido.html).
 
 ### El próximo paso del 5G
