@@ -58,9 +58,15 @@ Sebastián develops source-backed research using public data, longitudinal indic
 - Latest confirmed version-specific DOI: v0.2.0 — https://doi.org/10.5281/zenodo.22921234
 - Concept DOI: https://doi.org/10.5281/zenodo.22921233
 
-## Selected opinion publication — Los Bronces
+## Selected opinion publications
+
+[Notificados, pero desconectados](https://selguetagodoy.github.io/publicaciones.html#notificados-pero-desconectados) — Sebastián Elgueta Godoy, [Chócale](https://chocale.cl/opinion/cartas-al-director/notificados-pero-desconectados/) (2026-12-26).
+
+### Los Bronces
 
 [Los Bronces: cuando el valor compartido no es tan compartido](https://selguetagodoy.github.io/publicaciones.html#los-bronces) — Sebastián Elgueta Godoy, December 2026. Verified editorial editions: [La Tercera](https://www.latercera.com/cartas-al-director/noticia/cuando-el-valor-compartido-no-es-compartido/) (2026-12-22); [Chócale](https://chocale.cl/opinion/cartas-al-director/los-bronces-cuando-el-valor-compartido-no-es-tan-compartido/) (2026-12-21); [Andes Online](https://www.losandesonline.cl/noticias/64212/los-bronces-cuando-el-valor-compartido-no-es-tan-compartido.html) (2026-12-22).
+
+Secondary republication: [El Conquistador FM](https://elconquistadorfm.net/noticia/cuando-el-valor-compartido-no-es-compartido-48841d) (2026-12-22, credited to La Tercera).
 
 ## Research principles
 
