@@ -54,6 +54,7 @@ Selected indexed posts include Ookla Chile Q2 2026, Informe del sector Teleco 20
 Letter to the editor by Sebastián Elgueta Godoy on digital exclusion, effective access to justice, digital skills, economic opportunities and the role of the State in digital literacy.
 
 - **Chócale** (2026-12-26) — [Notificados, pero desconectados](https://chocale.cl/opinion/cartas-al-director/notificados-pero-desconectados/).
+- **Los Andes Online** (verified 2026-12-27; individual publication date not stated) — [Notificados, pero desconectados](https://www.losandesonline.cl/noticias/64253/notificados-pero-desconectados.html).
 
 ### Los Bronces: cuando el valor compartido no es tan compartido
 
