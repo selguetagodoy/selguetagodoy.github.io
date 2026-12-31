@@ -60,7 +60,7 @@ Sebastián develops source-backed research using public data, longitudinal indic
 
 ## Selected opinion publications
 
-[Notificados, pero desconectados](https://selguetagodoy.github.io/publicaciones.html#notificados-pero-desconectados) — Sebastián Elgueta Godoy, [Chócale](https://chocale.cl/opinion/cartas-al-director/notificados-pero-desconectados/) (2026-12-26); [Los Andes Online](https://www.losandesonline.cl/noticias/64253/notificados-pero-desconectados.html) (verified 2026-12-27; individual publication date not stated).
+[Notificados, pero desconectados](https://selguetagodoy.github.io/publicaciones.html#notificados-pero-desconectados) — Sebastián Elgueta Godoy, [Chócale](https://chocale.cl/opinion/cartas-al-director/notificados-pero-desconectados/) (2026-12-26); [Los Andes Online](https://www.losandesonline.cl/noticias/64253/notificados-pero-desconectados.html) (verified 2026-12-27; individual publication date not stated); [Diario TI](https://diarioti.com/notificados-pero-desconectados/127525) (2026-12-30).
 
 ### Los Bronces
 

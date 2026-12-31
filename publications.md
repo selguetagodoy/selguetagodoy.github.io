@@ -55,6 +55,7 @@ Letter to the editor by Sebastián Elgueta Godoy on digital exclusion, effective
 
 - **Chócale** (2026-12-26) — [Notificados, pero desconectados](https://chocale.cl/opinion/cartas-al-director/notificados-pero-desconectados/).
 - **Los Andes Online** (verified 2026-12-27; individual publication date not stated) — [Notificados, pero desconectados](https://www.losandesonline.cl/noticias/64253/notificados-pero-desconectados.html).
+- **Diario TI** (2026-12-30) — [Notificados, pero desconectados](https://diarioti.com/notificados-pero-desconectados/127525).
 
 ### Los Bronces: cuando el valor compartido no es tan compartido
 
